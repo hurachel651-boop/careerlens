@@ -1,6 +1,6 @@
 ---
 name: careerlens
-description: Research job descriptions, explain business models and concepts, and compare career paths. 用于分析招聘 JD、岗位解构、公司商业洞察、职业方向和多岗位比较。V0.1 输出有证据标注的 Markdown 研究，不提供个人适配、简历优化或面试训练。
+description: Research job descriptions, explain business models and concepts, and compare career paths. 用于分析招聘 JD、岗位解构、公司商业洞察、职业方向和多岗位比较。输出有证据标注的 Markdown、PDF、HTML 研究，不提供个人适配、简历优化或面试训练。
 ---
 
 # CareerLens
@@ -9,7 +9,7 @@ description: Research job descriptions, explain business models and concepts, an
 
 ## 入口与按需加载
 
-先读 [intake](references/intake.md) 与 [研究规则](references/research-rules.md)。明确请求直接执行，无任务时才展示三个模式菜单。默认 Standard。
+先读 [intake](references/intake.md) 与 [研究规则](references/research-rules.md)。依据 [格式与交付](references/export.md) 开场确认格式和保存方式，已指定的选择直接采用。无任务时展示三个模式菜单。默认 Standard。
 
 | 用户目标 | 加载 |
 | --- | --- |
@@ -27,4 +27,4 @@ description: Research job descriptions, explain business models and concepts, an
 4. 依据 [Markdown 模板](assets/markdown/report.md) 整理结果；按模式选择相关章节，不填无意义空表。
 5. 交付前读 [核验规则](references/verification.md)，修正可修正问题，保留未解决限制。
 
-默认在对话输出 Markdown。用户要求保存时，写入用户指定的独立工作区，使用不冲突文件名，不覆盖历史文件，不默认保存到 Skill 源码。JSON 是可选结构化契约，见 [数据说明](references/data-contract.md)；不执行 PDF/HTML 渲染或自动知识归档。
+按照 [格式与交付](references/export.md) 交付所选格式及保存路径，每次输出后提供相关下一步选项。
