@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "report_id": "example-supply-chain",
+  "mode": "job-decode",
+  "title": "模拟数据契约样例",
+  "depth": "quick",
+  "language": "zh-CN",
+  "job": {
+    "company": null,
+    "title": "供应链运营实习生",
+    "industry": null,
+    "location": null
+  },
+  "summary": "仅用于数据契约与引用检查，不是完整报告的 JSON 镜像。",
+  "sections": [
+    {
+      "title": "定位",
+      "claims": [
+        {
+          "kind": "JD",
+          "text": "维护订单和库存台账；输入为教学模拟招聘材料。",
+          "source_ids": [
+            "J1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "J1",
+      "title": "模拟供应链岗位",
+      "locator": "tests/fixtures/supply-chain.md",
+      "accessed_at": "2026-12-03",
+      "nature": "simulation"
+    }
+  ],
+  "responsibilities": [
+    "R1 维护台账"
+  ],
+  "knowledge_cards": [],
+  "career_paths": [],
+  "uncertainties": [
+    "公司未知"
+  ],
+  "next_actions": [
+    "收集真实 JD"
+  ]
+}
