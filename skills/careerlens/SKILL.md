@@ -1,6 +1,6 @@
 ---
 name: careerlens
-description: Research job descriptions, explain business models and concepts, and compare career paths. 用于分析招聘 JD、岗位解构、公司商业洞察、职业方向和多岗位比较。输出有证据标注的 Markdown、PDF、HTML 研究，不提供个人适配、简历优化或面试训练。
+description: Research job descriptions, explain business models and concepts, and compare career paths. 用于分析招聘 JD、岗位解构、公司商业洞察、职业方向和多岗位比较。输出有证据标注的 Markdown、PDF、HTML 研究，岗位解构附十道模拟面试题并支持逐题练习；个人适配与简历优化尚未提供。
 ---
 
 # CareerLens
@@ -9,7 +9,7 @@ description: Research job descriptions, explain business models and concepts, an
 
 ## 入口与按需加载
 
-先读 [intake](references/intake.md) 与 [研究规则](references/research-rules.md)。依据 [格式与交付](references/export.md) 开场确认格式和保存方式，已指定的选择直接采用。无任务时展示三个模式菜单。默认 Standard。
+先读 [intake](references/intake.md) 与 [研究规则](references/research-rules.md)。依照 intake 的顺序逐步确认研究模式、深度、格式，再收集材料与确认文件保存位置。每次只展示当前一步，等待用户选择；已明确的选择直接采用。
 
 | 用户目标 | 加载 |
 | --- | --- |
@@ -17,7 +17,7 @@ description: Research job descriptions, explain business models and concepts, an
 | 公司如何赚钱、业务流程、专业概念 | [商业洞察](references/modes/business-insight.md) |
 | 职业方向、岗位或行业比较、迁移路径 | [职业探索](references/modes/career-explore.md) |
 
-组合任务仅加载涉及的模式，共用来源表；不得为演示完整性加载所有模式。Career Fit、Job Ready、Career Wiki 尚未实现；相关请求说明版本边界并提供可行的研究部分，不伪装完成。
+组合任务仅加载涉及的模式，共用来源表；不得为演示完整性加载所有模式。个人适配、完整求职实战模式及知识库尚未实现。岗位解构支持十道模拟面试题与逐题练习，由岗位解构规则处理。
 
 ## 研究与交付
 
